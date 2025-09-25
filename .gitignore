@@ -1,0 +1,15 @@
+
+
+
+
+node_modules/
+
+# Ignore build/dist
+dist/
+
+# Ignore env files
+.env
+
+ ../ai-engine/
+
+
